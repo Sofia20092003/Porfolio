@@ -32,6 +32,7 @@ Abre `index.html` en un navegador. La página utiliza recursos guardados en `img
     ├── foto.jpeg
     ├── imgHundirLaFlota.png
     ├── imfPortafolio.png
+    ├── logo-the-hidden-chapter.png
     └── logoMc.png
 ```
 
