@@ -1,54 +1,44 @@
-Este proyecto consiste en el desarrollo de un Currículum Vitae Web diseñado con HTML5 y CSS3, aplicando conceptos modernos de maquetación como Flexbox, Grid, animaciones suaves y diseño responsive.
+# Portfolio de Sofía Rodríguez
 
-Descripción:
-Se trata de un CV digital estructurado en diferentes secciones:
- -Información personal
- -Formación académica
- -Experiencia laboral
- -Conocimientos técnicos (con barras de progreso animadas)
- -Habilidades e idiomas
- -Proyectos destacados
- -Formulario de contacto
+Portfolio personal de Sofía Rodríguez, estudiante del Grado Superior en Desarrollo de Aplicaciones Web (DAW) en el CPR Liceo La Paz, en A Coruña. Presenta su formación, experiencia, tecnologías en aprendizaje y proyectos académicos y personales.
 
-El diseño está basado en un estilo limpio, minimalista y moderno, con tarjetas visuales, efectos hover y degradados.
+## Ver el portfolio
 
-Tecnologías utilizadas:
- -HTML
- -CSS:
-   *Variables CSS (Custom Properties)
-   *Flexbox
-   *CSS Grid
-   *Transiciones y animaciones
-   *Pseudo-elementos (::before)
-   *Diseño responsive sin media queries complejas
+Abre `index.html` en un navegador. La página utiliza recursos guardados en `img/` y Google Fonts para las tipografías; sin conexión, el navegador recurrirá a fuentes de respaldo.
 
-Características Destacadas:
-🎯 Diseño centrado y estructurado en tarjetas
-✨ Efectos hover con elevación (box-shadow + transform)
-📊 Barras de habilidades animadas
-📱 Adaptación automática mediante Grid (auto-fit y minmax)
-🎨 Uso de degradados y sombras suaves
-📩 Formulario de contacto estilizado
+## Contenido
 
-El proyecto incluye:
-   *Perfil personal con imagen
-   *Experiencia laboral en formato tarjeta
-   *Sección de proyectos con enlaces a GitHub
-   *Formulario funcional (estructura preparada para backend futuro)
+- Perfil profesional y enlaces a GitHub y LinkedIn.
+- Secciones separadas de Formación y Experiencia laboral, con un diseño de tarjetas uniforme. La experiencia como entrenadora en McDonald’s destaca la formación de nuevas incorporaciones, el apoyo al equipo y las habilidades transferibles al desarrollo web.
+- Tecnologías organizadas por áreas, sin porcentajes de nivel.
+- Proyectos académicos y un proyecto personal en desarrollo.
+- Formulario que prepara un mensaje en la aplicación de correo del visitante.
 
-Objetivo Académico:
-Este proyecto fue desarrollado como práctica del ciclo formativo de Desarrollo de Aplicaciones Web (DAW), aplicando conocimientos de:
-   *Maquetación web
-   *Diseño responsive
-   *Organización semántica en HTML
-   *Buenas prácticas en CSS
+## Tecnologías
 
-Mejoras Futuras:
-   *Añadir media queries específicas para móviles
-   *Implementar validación del formulario con JavaScript
-   *Conectar el formulario a un backend
-   *Añadir animaciones más avanzadas
+- HTML semántico y accesible.
+- CSS con variables, Grid, Flexbox, estados interactivos y media queries para escritorio, tablet y móvil.
+- JavaScript para el menú móvil, las animaciones de entrada y el formulario de correo.
 
-Autor:
-Sofia Rodriguez
-Estudiante de Desarrollo de Aplicaciones Web
+## Estructura
+
+```text
+.
+├── index.html
+├── porfolio.css
+├── README.md
+└── img/
+    ├── daweb.jpg
+    ├── foto.jpeg
+    ├── imgHundirLaFlota.png
+    ├── imfPortafolio.png
+    └── logoMc.png
+```
+
+El archivo `img/bachiller.html` es un recurso descargado que ya estaba dentro de la carpeta de imágenes; no forma parte de la página del portfolio.
+
+## Contacto
+
+- GitHub: [Sofia20092003](https://github.com/Sofia20092003)
+- LinkedIn: [Angela Sofía Rodríguez Arciniegas](https://www.linkedin.com/in/angela-sofia-rodriguez-arciniegas-17bb173ab/)
+- Correo: [ansoroar@gmail.com](mailto:ansoroar@gmail.com)

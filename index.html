@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f1e9">
+  <meta name="description" content="Portfolio de Sofía Rodríguez, estudiante de Desarrollo de Aplicaciones Web en A Coruña. Proyectos, formación y contacto.">
+  <title>Sofía Rodríguez | Desarrollo web</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="porfolio.css">
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+  <header class="site-header">
+    <nav class="navigation wrap" aria-label="Navegación principal">
+      <a class="brand" href="#inicio" aria-label="Sofía Rodríguez, inicio">SR<span>.</span></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu-principal">
+        <span class="menu-toggle__text">Menú</span>
+        <span class="menu-toggle__icon" aria-hidden="true"><i></i><i></i></span>
+      </button>
+      <div class="navigation__links" id="menu-principal">
+        <a href="#sobre-mi">Sobre mí</a>
+        <a href="#formacion">Formación</a>
+        <a href="#experiencia">Experiencia</a>
+        <a href="#proyectos">Proyectos</a>
+        <a class="navigation__contact" href="#contacto">Hablemos <span aria-hidden="true">↗</span></a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="contenido">
+    <section class="hero wrap" id="inicio" aria-labelledby="hero-title">
+      <div class="hero__copy" data-reveal>
+        <p class="eyebrow"><span class="status-dot"></span> Estudiante de DAW · A Coruña</p>
+        <h1 id="hero-title">Hola, soy<br><span>Sofía Rodríguez.</span></h1>
+        <p class="hero__lead">Aprendo creando: desarrollo aplicaciones web, exploro nuevas tecnologías y convierto ideas en proyectos.</p>
+        <div class="hero__actions">
+          <a class="button button--primary" href="#proyectos">Ver mis proyectos <span aria-hidden="true">↓</span></a>
+          <a class="text-link" href="mailto:ansoroar@gmail.com">Escríbeme <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="hero__socials" aria-label="Perfiles profesionales">
+          <a href="https://github.com/Sofia20092003" target="_blank" rel="noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+          <a href="https://www.linkedin.com/in/angela-sofia-rodriguez-arciniegas-17bb173ab/" target="_blank" rel="noreferrer">LinkedIn <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+      <div class="hero__portrait" data-reveal>
+        <div class="portrait-frame"><img src="img/foto.jpeg" alt="Retrato de Sofía Rodríguez"></div>
+        <span class="portrait-note">curiosa por naturaleza <span aria-hidden="true">✳</span></span>
+        <span class="hero__index" aria-hidden="true">01 / 05</span>
+      </div>
+      <a class="scroll-cue" href="#sobre-mi"><span aria-hidden="true">↓</span> Desliza para conocerme</a>
+    </section>
+
+    <section class="section about-section" id="sobre-mi" aria-labelledby="about-title">
+      <div class="wrap about-grid">
+        <div class="section-heading" data-reveal>
+          <p class="eyebrow">01 — Un poco sobre mí</p>
+          <h2 id="about-title">Tecnología con<br><em>ganas de aprender.</em></h2>
+        </div>
+        <div class="about-copy" data-reveal>
+          <p>Estudio el Grado Superior en Desarrollo de Aplicaciones Web (DAW) en el CPR Liceo La Paz y me interesa el desarrollo de software y la creación de aplicaciones web. Amplío lo aprendido mediante ejercicios y proyectos prácticos, especialmente con Java, Spring Boot, SQL y React.</p>
+          <p>Compagino mis estudios con mi trabajo como entrenadora en McDonald’s. Formar y acompañar a nuevas personas, explicar procedimientos y resolver dudas me ha ayudado a desarrollar comunicación, organización, liderazgo y trabajo en equipo. Busco prácticas en el sector tecnológico donde aplicar mis conocimientos, adquirir experiencia y seguir creciendo como programadora.</p>
+          <a class="text-link" href="#contacto">Busco prácticas de DAW <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="about-note" data-reveal><span aria-hidden="true">✳</span><p>De Colombia a A Coruña: nuevos retos, aprendizajes y mucho código por delante.</p></div>
+      </div>
+    </section>
+
+    <section class="section wrap" id="formacion" aria-labelledby="formation-title">
+      <div class="section-heading section-heading--row" data-reveal>
+        <div><p class="eyebrow">02 — Lo que he estudiado</p><h2 id="formation-title">Formación</h2></div>
+        <p class="section-aside">Una base que sigo ampliando con proyectos y aprendizaje práctico.</p>
+      </div>
+      <div class="journey-grid">
+        <article class="journey-card" data-reveal>
+          <span class="card-kicker">Grado Superior</span>
+          <div class="journey-card__top"><div><h3>Desarrollo de Aplicaciones Web</h3><p class="muted">CPR Liceo La Paz · A Coruña</p></div><span class="year">2025 — hoy</span></div>
+          <p>Grado Superior enfocado en programación, desarrollo web y bases de datos.</p>
+        </article>
+        <article class="journey-card" data-reveal>
+          <span class="card-kicker">Bachillerato</span>
+          <div class="journey-card__top"><div><h3>Bachillerato</h3><p class="muted">Colegio Santa Ana · Bogotá, Colombia</p></div><span class="year">2015 — 2021</span></div>
+          <p>Formación previa a mis estudios de Desarrollo de Aplicaciones Web.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section section--tinted" id="experiencia" aria-labelledby="experience-title">
+      <div class="wrap">
+        <div class="section-heading section-heading--row" data-reveal>
+          <div><p class="eyebrow">03 — Lo que hago</p><h2 id="experience-title">Experiencia laboral</h2></div>
+          <p class="section-aside">Una experiencia que también forma parte de mi manera de trabajar y aprender.</p>
+        </div>
+        <div class="journey-grid journey-grid--single">
+          <article class="journey-card" data-reveal>
+            <span class="card-kicker">Entrenadora</span>
+            <div class="journey-card__top"><div><h3>McDonald’s</h3><p class="muted">A Coruña</p></div><span class="year">junio de 2024 — actualidad</span></div>
+            <ul class="experience-duties">
+              <li>Formo y acompaño a nuevas incorporaciones durante su aprendizaje en el puesto.</li>
+              <li>Explico y superviso procedimientos, protocolos y estándares de trabajo.</li>
+              <li>Hago seguimiento del aprendizaje y resuelvo dudas durante la incorporación.</li>
+            </ul>
+            <p class="experience-connection">Esta experiencia fortalece mi comunicación, organización, liderazgo y trabajo en equipo: competencias que también aporto a mis proyectos de desarrollo web.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section skills-section" aria-labelledby="skills-title">
+      <div class="wrap skills-grid">
+        <div class="section-heading" data-reveal><p class="eyebrow">04 — Lo que estoy aprendiendo</p><h2 id="skills-title">Herramientas<br><em>en mi mochila.</em></h2><p class="section-aside">Una lista viva: sigo practicando y ampliando mis conocimientos con cada proyecto.</p></div>
+        <div class="skill-groups" data-reveal>
+          <div class="skill-group"><h3>Desarrollo web</h3><ul class="tag-list"><li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>React</li><li>TypeScript</li><li>Bootstrap</li></ul></div>
+          <div class="skill-group"><h3>Programación & datos</h3><ul class="tag-list"><li>Java</li><li>Spring Boot</li><li>Spring Data JPA</li><li>MySQL</li><li>SQL</li></ul></div>
+          <div class="skill-group"><h3>Herramientas</h3><ul class="tag-list"><li>Git</li><li>GitHub</li><li>VS Code</li><li>Linux</li></ul></div>
+          <div class="skill-group"><h3>También me define</h3><ul class="tag-list tag-list--soft"><li>Trabajo en equipo</li><li>Adaptabilidad</li><li>Aprendizaje continuo</li><li>Inglés B1</li></ul></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section wrap" id="proyectos" aria-labelledby="projects-title">
+      <div class="section-heading section-heading--row" data-reveal>
+        <div><p class="eyebrow">05 — Aprender haciendo</p><h2 id="projects-title">Proyectos seleccionados</h2></div>
+        <a class="text-link" href="https://github.com/Sofia20092003" target="_blank" rel="noreferrer">Más en GitHub <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="project-grid">
+        <article class="project-card project-card--featured" data-reveal>
+          <a class="project-card__image" href="https://github.com/Sofia20092003/HundirLaFlota" target="_blank" rel="noreferrer" aria-label="Ver código de Hundir la Flota en GitHub"><img src="img/imgHundirLaFlota.png" alt="Vista del proyecto Hundir la Flota" loading="lazy"><span class="project-card__arrow" aria-hidden="true">↗</span></a>
+          <div class="project-card__body"><p class="card-kicker">Práctica académica · Java</p><h3>Hundir la Flota</h3><p>Un juego de consola para poner en práctica la lógica de programación, las estructuras de control y la organización del código.</p><a class="text-link" href="https://github.com/Sofia20092003/HundirLaFlota" target="_blank" rel="noreferrer">Explorar repositorio <span aria-hidden="true">↗</span></a></div>
+        </article>
+        <article class="project-card" data-reveal>
+          <a class="project-card__image project-card__image--portfolio" href="https://github.com/Sofia20092003/Portafolio" target="_blank" rel="noreferrer" aria-label="Ver código de este portfolio en GitHub"><img src="img/imfPortafolio.png" alt="Captura de la versión anterior del portfolio" loading="lazy"><span class="project-card__arrow" aria-hidden="true">↗</span></a>
+          <div class="project-card__body"><p class="card-kicker">Proyecto web · HTML & CSS</p><h3>Mi portfolio</h3><p>Una web personal en evolución: estructura semántica, estilos propios y adaptación a distintos tamaños de pantalla.</p><a class="text-link" href="https://github.com/Sofia20092003/Portafolio" target="_blank" rel="noreferrer">Explorar repositorio <span aria-hidden="true">↗</span></a></div>
+        </article>
+        <article class="project-card project-card--in-progress" data-reveal>
+          <div class="project-card__illustration" aria-hidden="true"><span>the<br>hidden<br>chapter</span><i>✳</i></div>
+          <div class="project-card__body"><p class="card-kicker">En desarrollo · React & TypeScript</p><h3>The Hidden Chapter</h3><p>Una librería web de inspiración literaria que estoy construyendo para aprender React y TypeScript paso a paso.</p><span class="text-link text-link--quiet">Proyecto en curso</span></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contacto" aria-labelledby="contact-title">
+      <div class="wrap contact-grid">
+        <div data-reveal><p class="eyebrow">¿Tienes una oportunidad o una idea?</p><h2 id="contact-title">Hagamos algo<br><em>interesante.</em></h2><p class="contact-intro">Estoy buscando prácticas de DAW y abierta a conocer nuevos proyectos. Puedes escribirme directamente o dejarme un mensaje.</p><a class="contact-email" href="mailto:ansoroar@gmail.com">ansoroar@gmail.com <span aria-hidden="true">↗</span></a></div>
+        <form class="contact-form" id="contact-form" data-reveal>
+          <label for="nombre">Tu nombre</label><input id="nombre" name="nombre" type="text" autocomplete="name" placeholder="¿Cómo te llamas?" required>
+          <label for="correo">Tu correo</label><input id="correo" name="correo" type="email" autocomplete="email" placeholder="nombre@empresa.com" required>
+          <label for="mensaje">¿En qué puedo ayudarte?</label><textarea id="mensaje" name="mensaje" rows="4" placeholder="Cuéntame un poco…" required></textarea>
+          <button class="button button--light" type="submit">Preparar mensaje <span aria-hidden="true">↗</span></button>
+          <p class="form-note" id="form-note" aria-live="polite">Se abrirá tu aplicación de correo para enviar el mensaje.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer wrap"><a class="brand" href="#inicio">SR<span>.</span></a><p>Hecho con curiosidad en A Coruña · <span id="current-year">2026</span></p><a class="back-to-top" href="#inicio">Volver arriba ↑</a></footer>
+
+  <script>
+    const menuButton = document.querySelector('.menu-toggle');
+    const menu = document.querySelector('.navigation__links');
+
+    menuButton.addEventListener('click', () => {
+      const isOpen = menuButton.getAttribute('aria-expanded') === 'true';
+      menuButton.setAttribute('aria-expanded', String(!isOpen));
+      menu.classList.toggle('is-open', !isOpen);
+    });
+
+    menu.querySelectorAll('a').forEach((link) => {
+      link.addEventListener('click', () => {
+        menuButton.setAttribute('aria-expanded', 'false');
+        menu.classList.remove('is-open');
+      });
+    });
+
+    const revealItems = document.querySelectorAll('[data-reveal]');
+    if ('IntersectionObserver' in window) {
+      const revealObserver = new IntersectionObserver((entries, observer) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('is-visible');
+            observer.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.12 });
+      revealItems.forEach((item) => revealObserver.observe(item));
+    } else {
+      revealItems.forEach((item) => item.classList.add('is-visible'));
+    }
+
+    document.querySelector('#current-year').textContent = new Date().getFullYear();
+
+    document.querySelector('#contact-form').addEventListener('submit', (event) => {
+      event.preventDefault();
+      const form = event.currentTarget;
+      const name = form.elements.nombre.value.trim();
+      const email = form.elements.correo.value.trim();
+      const message = form.elements.mensaje.value.trim();
+      const subject = encodeURIComponent(`Mensaje desde el portfolio de ${name}`);
+      const body = encodeURIComponent(`${message}\n\nMi correo: ${email}`);
+      document.querySelector('#form-note').textContent = 'He preparado el mensaje en tu aplicación de correo.';
+      window.location.href = `mailto:ansoroar@gmail.com?subject=${subject}&body=${body}`;
+    });
+  </script>
+</body>
+</html>
